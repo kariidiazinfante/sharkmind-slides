@@ -2,7 +2,7 @@
 
 Background slides for a one-minute talk about SharkMind, an AI-powered startup evaluation tool.
 
-**Live:** https://notcronox.github.io/sharkmind-slides/
+**Live:** https://kariidiazinfante.github.io/sharkmind-slides/
 
 Controls: → / Space next · ← back · 1–4 jump · R replay · F fullscreen. On a phone, swipe or tap.
 
